@@ -1,0 +1,8 @@
+{
+    "display_name": "顺序自动发送",
+    "loading_order": 100,
+    "enabled": true,
+    "js": "index.js",
+    "author": "",
+    "version": "1.0"
+}
